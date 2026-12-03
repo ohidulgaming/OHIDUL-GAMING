@@ -1,9 +1,10 @@
 // Firebase Console থেকে পাওয়া config এখানে বসাও। README-BN.md দেখো।
 export const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyDJaBW9SWC3xBzuoKZZGG8rbOFSOeOTFNg",
+  authDomain: "ohidul-gaming.firebaseapp.com",
+  projectId: "ohidul-gaming",
+  storageBucket: "ohidul-gaming.firebasestorage.app",
+  messagingSenderId: "424801566543",
+  appId: "1:424801566543:web:209ca5a75d2aa0cf084f3a",
+  measurementId: "G-F3Z1JH7BMM"
 };
